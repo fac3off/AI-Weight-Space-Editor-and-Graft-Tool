@@ -1,0 +1,7 @@
+customtkinter>=5.2.0
+ollama>=0.1.0
+openai>=1.0.0
+safetensors>=0.4.0
+torch>=2.0.0
+weightspace>=0.1.0
+ai-model-explorer>=0.1.0

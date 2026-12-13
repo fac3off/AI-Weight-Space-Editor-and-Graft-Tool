@@ -1,0 +1,61 @@
+{
+  "run_id": "1aa5080463bb",
+  "llm": "openai:Qwen3.6-35B-A3B-NVFP4",
+  "mode": "fix",
+  "thinking": "high",
+  "speed": null,
+  "answer": "",
+  "confidence": null,
+  "stop_reason": "answered",
+  "error": null,
+  "steps": 29,
+  "seconds": 421.031,
+  "forward_used": 1,
+  "forward_budget": 5,
+  "forward_calls": [
+    {
+      "probe": "simple_check",
+      "arguments": {},
+      "output": "{\n \"note\": \"probe placeholder - sostituire con una probe reale per il proprio modello\"\n}",
+      "cost": 1,
+      "seconds": 0.0
+    }
+  ],
+  "changed_params": 0,
+  "total_params": 3468837945,
+  "changed_fraction": 0.0,
+  "tensors": [],
+  "tokens": {
+    "input_tokens": 899692,
+    "output_tokens": 24250,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 29,
+    "total_tokens": 923942
+  },
+  "cost_usd": null,
+  "timings": {
+    "llm": {
+      "calls": 29,
+      "seconds": 420.813
+    },
+    "tool:list_tensors": {
+      "calls": 4,
+      "seconds": 0.016
+    },
+    "tool:forward_simple_check": {
+      "calls": 1,
+      "seconds": 0.0
+    },
+    "tool:python": {
+      "calls": 24,
+      "seconds": 0.187
+    }
+  },
+  "usage": {
+    "completion_tokens": 24250,
+    "prompt_tokens": 899692,
+    "total_tokens": 923942
+  }
+}

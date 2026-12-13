@@ -1,0 +1,61 @@
+{
+  "run_id": "7a1cd849acc1",
+  "llm": "openai:VladimirGav/gemma4-26b-16GB-VRAM-Uncensored:latest",
+  "mode": "fix",
+  "thinking": "high",
+  "speed": null,
+  "answer": "",
+  "confidence": null,
+  "stop_reason": "answered",
+  "error": null,
+  "steps": 8,
+  "seconds": 23.64,
+  "forward_used": 1,
+  "forward_budget": 5,
+  "forward_calls": [
+    {
+      "probe": "simple_check",
+      "arguments": {},
+      "output": "{\n \"note\": \"probe placeholder - sostituire con una probe reale per il proprio modello\"\n}",
+      "cost": 1,
+      "seconds": 0.0
+    }
+  ],
+  "changed_params": 0,
+  "total_params": 2393872518,
+  "changed_fraction": 0.0,
+  "tensors": [],
+  "tokens": {
+    "input_tokens": 60121,
+    "output_tokens": 1867,
+    "cached_input_tokens": 52024,
+    "cache_write_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 8,
+    "total_tokens": 61988
+  },
+  "cost_usd": null,
+  "timings": {
+    "llm": {
+      "calls": 8,
+      "seconds": 23.61
+    },
+    "tool:forward_simple_check": {
+      "calls": 1,
+      "seconds": 0.0
+    },
+    "tool:list_tensors": {
+      "calls": 1,
+      "seconds": 0.0
+    },
+    "tool:python": {
+      "calls": 3,
+      "seconds": 0.03
+    }
+  },
+  "usage": {
+    "completion_tokens": 1867,
+    "prompt_tokens": 60121,
+    "total_tokens": 61988
+  }
+}
