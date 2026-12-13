@@ -3,6 +3,8 @@
 A desktop GUI for **inspecting, perturbing, and grafting** the weights of
 safetensors models — plus an LLM-assisted editing pipeline via `weightspace`.
 
+<img width="1052" height="1052" alt="AppScreenshot" src="https://github.com/user-attachments/assets/5837dd22-a645-464d-9b95-32b29ba814ae" />
+
 > ⚠️ **Experimental.** Weight surgery can improve OR degrade a model
 > unpredictably. Always save to a new file and verify with a real probe.
 
